@@ -1,0 +1,55 @@
+
+# Dependencies
+/node_modules
+/dist
+/release
+
+# Frontend build output
+/dist/
+/.vite/
+
+# Rust / Tauri build output
+/target/
+/src-tauri/target/
+/src-tauri/gen/schemas/
+
+# Downloaded build-time sidecars
+/src-tauri/sidecars/
+
+# Packaged releases
+/release/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+.envrc
+.secrets/
+
+# Private keys and local certificates
+*.key
+*.p12
+*.pfx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*~
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.idea/
+.vscode/*
+!.vscode/extensions.json
+

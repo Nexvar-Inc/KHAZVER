@@ -1,0 +1,18 @@
+{
+  "productName": "KHAZVER",
+  "mainBinaryName": "khazver",
+  "bundle": {
+    "targets": ["deb", "appimage"],
+    "category": "Productivity",
+    "resources": {
+      "sidecars/cloudflared": "cloudflared",
+      "sidecars/cloudflared-LICENSE.txt": "cloudflared-LICENSE.txt"
+    },
+    "linux": {
+      "deb": {
+        "depends": ["libxdo3", "xdg-utils"],
+        "desktopTemplate": "linux/khazver.desktop"
+      }
+    }
+  }
+}
